@@ -10,6 +10,10 @@ Works with the Agent Memory Protocol and similar self-describing memory formats.
 python3 extract.py response.txt
 ```
 
+## Protocol
+
+https://github.com/AtlasTheGrey/agent-memory-protocol
+
 ## Status
 
 Public, MIT-licensed. Minimal extractor for agent memory blocks.
