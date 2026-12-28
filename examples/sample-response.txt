@@ -1,0 +1,14 @@
+Here is a normal model response that ends with a memory block.
+
+The user asked for a concise summary.
+
+```json
+{
+  "memory": {
+    "facts": ["user prefers concise output"],
+    "decisions": ["keep extractor dependency-free"],
+    "open_tasks": ["add more edge-case tests"],
+    "context": "demonstrating portable local agent memory"
+  }
+}
+```
