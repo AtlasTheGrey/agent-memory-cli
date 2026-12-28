@@ -11,8 +11,10 @@ Most agent memory systems either require a specific platform or add latency and 
 ## Usage
 
 ```bash
-python3 extract.py response.txt
+python3 extract.py examples/sample-response.txt
 ```
+
+Sample input is included at `examples/sample-response.txt`.
 
 ## Protocol
 
